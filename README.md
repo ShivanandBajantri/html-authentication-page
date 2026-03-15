@@ -25,3 +25,20 @@ Logout → Login
 ## Repository
 
 Public GitHub Repository containing all files.
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Register Page
+![Register Page](screenshots/register.png)
+
+### Forgot Password Page
+![Forgot Password Page](screenshots/forgot-password.png)
+
+### Reset Password Page
+![Reset Password Page](screenshots/reset-password.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
