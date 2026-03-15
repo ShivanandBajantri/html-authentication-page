@@ -1,0 +1,18 @@
+body{
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(120deg,#667eea,#764ba2);
+min-height:100vh;
+}
+
+.card{
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.btn{
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
